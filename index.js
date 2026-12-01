@@ -10,7 +10,7 @@ import { prisma } from "./lib/prisma.js";
 function assertPrismaRoomModels() {
   if (!prisma.user?.findMany || !prisma.lodging_room?.findMany) {
     throw new Error(
-      "[HotCol Room API] Prisma client is out of date — expected shared HotCol models are missing. Run `npm run prisma:generate` in BackEnd.",
+      "[HostPilot Room API] Prisma client is out of date — expected shared HostPilot models are missing. Run `npm run prisma:generate` in BackEnd.",
     );
   }
 }
@@ -56,7 +56,7 @@ server.applyMiddleware({
 app.get("/health", (_req, res) => {
   res.status(200).json({
     status: "OK",
-    service: "HotCol Room GraphQL API",
+    service: "HostPilot Room GraphQL API",
     timestamp: new Date().toISOString(),
   });
 });
@@ -64,7 +64,7 @@ app.get("/health", (_req, res) => {
 app.get("/", (_req, res) => {
   res.status(200).json({
     status: "OK",
-    service: "HotCol Room GraphQL API",
+    service: "HostPilot Room GraphQL API",
     graphql: "/graphql",
     health: "/health",
   });

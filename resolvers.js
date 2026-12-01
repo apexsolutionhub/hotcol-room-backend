@@ -5,7 +5,7 @@ export const resolvers = {
   DateTime: DateTimeResolver,
   JSON: GraphQLJSON,
   Query: {
-    _health: () => "HotCol Room GraphQL API is running",
+    _health: () => "HostPilot Room GraphQL API is running",
     ...guestResolvers.Query,
   },
   Mutation: {

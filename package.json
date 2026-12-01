@@ -1,7 +1,7 @@
 {
   "name": "hotcol-room-backend",
   "version": "1.0.0",
-  "description": "Apollo GraphQL backend for the HotCol Room app.",
+  "description": "Apollo GraphQL backend for the HostPilot Room app.",
   "main": "index.js",
   "type": "module",
   "scripts": {
